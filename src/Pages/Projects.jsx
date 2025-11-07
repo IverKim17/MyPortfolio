@@ -1,7 +1,7 @@
 import { useEffect } from "react"
 import { useLocation } from "react-router-dom"
 
-function Projects() {
+export default function Projects() {
   const location = useLocation()
 
   useEffect(() => {
@@ -28,7 +28,7 @@ function Projects() {
         </h1>
 
         <div className="flex flex-wrap justify-center gap-6 mb-6">
-          {["/Coffee_Shop.png", "/Coffee_Menu_1.png", "/Coffee_Menu_2.png"].map(
+          {["public/Coffee_Shop.png", "/Coffee_Menu_1.png", "/Coffee_Menu_2.png"].map(
             (src, i) => (
               <img
                 key={i}
@@ -145,4 +145,3 @@ function Projects() {
   )
 }
 
-export default Projects
