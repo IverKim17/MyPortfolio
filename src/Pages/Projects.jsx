@@ -1,7 +1,7 @@
 import { useEffect } from "react"
 import { useLocation } from "react-router-dom"
 
-export default function Projects() {
+ function Projects() {
   const location = useLocation()
 
   useEffect(() => {
@@ -145,3 +145,4 @@ export default function Projects() {
   )
 }
 
+export default Projects

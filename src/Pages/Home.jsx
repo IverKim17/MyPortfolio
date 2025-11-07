@@ -1,6 +1,6 @@
 import CardSlider from "@/components/ui/CardSlider"
 
-export default function Home() {
+ function Home() {
   return (
     <>
       {/* Hero Section */}
@@ -26,3 +26,5 @@ export default function Home() {
     </>
   )
 }
+
+export default Home

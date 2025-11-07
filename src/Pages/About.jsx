@@ -1,7 +1,7 @@
 import React from "react";
 import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 
-export default function About() {
+ function About() {
   return (
     <section className="min-h-screen bg-gradient-to-b from-gray-900 via-purple-950 to-gray-900 text-gray-200 flex flex-col md:flex-row items-start justify-center px-6 py-12 gap-10">
 
@@ -88,3 +88,5 @@ export default function About() {
     </section>
   );
 }
+
+export default About

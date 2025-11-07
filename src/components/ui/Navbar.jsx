@@ -2,7 +2,7 @@ import { useState } from "react"
 import { Link } from "react-router-dom"
 import { Menu, X } from "lucide-react"
 
-export default function Navbar() {
+ function Navbar() {
   const [open, setOpen] = useState(false)
 
   const navItems = [
@@ -81,3 +81,5 @@ export default function Navbar() {
     </header>
   )
 }
+
+export default Navbar

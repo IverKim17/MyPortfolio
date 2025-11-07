@@ -2,7 +2,7 @@ import { Mail, Phone, Facebook, Instagram, Github } from "lucide-react"
 import { Button } from "@/components/ui/Ui/button"
 import { Card, CardHeader, CardTitle, CardContent } from "@/components/ui/card"
 
-export default function Contact() {
+ function Contact() {
   return (
     <section
       id="contact"
@@ -96,3 +96,5 @@ export default function Contact() {
     </section>
   )
 }
+
+export default Contact

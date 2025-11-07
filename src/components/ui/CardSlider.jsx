@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/Ui/dialog"
 import { Button } from "@/components/ui/Ui/button"
 
-export default function CardSlider() {
+ function CardSlider() {
   const sliderRef = useRef(null)
   const navigate = useNavigate()
 
@@ -128,3 +128,5 @@ export default function CardSlider() {
     </div>
   )
 }
+
+export default CardSlider
